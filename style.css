@@ -1,0 +1,257 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+h1{
+    color:white;
+     
+}
+.banner{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(63, 59, 59, 0.75)), url(wallpaper\ home.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.navbar{
+    width: 85%;
+    margin: auto;
+    padding: 35px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    width:120px;
+    cursor: pointer;
+}
+.navbar ul li{
+    list-style: none;
+    display:inline-block;
+    margin: 0 20px;
+    position: relative;
+}
+.navbar ul li a{
+    text-decoration: none;
+    color: #fff;
+    text-transform: uppercase;
+}
+.navbar ul li::after{
+    content:'';
+    height: 3px;
+    width: 0%;
+    background: #009688;
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    transition: 0.5s;
+}
+.navbar ul li:hover::after{
+    width: 100%;
+}
+.content{
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: center;
+    color: #fff;
+}
+.content h1{
+    font-size: 70px;
+    margin-top: 80px;
+}
+.content p{
+    margin: 20px auto;
+    font-weight: 100;
+    line-height: 25px;
+    font-size: 25px;
+}
+button{
+    width: 200px;
+    padding: 15px 0;
+    text-align: center;
+    margin: 20px 10px;
+    border-radius: 25px;
+    font-weight: bold;
+    border: 2px solid #009688;
+    background: transparent;
+    color: #fff;
+    cursor: pointer;
+    position:relative;
+    overflow: hidden;
+}
+span{
+    background:#009688;
+    height: 100%;
+    width: 0%;
+    border-radius: 25px;
+    position: absolute;
+    left: 0%;
+    bottom: 0%;
+    z-index: -1;
+    transition: 0.5s;
+}
+button:hover span{
+    width: 100%;
+}
+button:hover{
+    border: none;
+    
+}
+*section{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+  
+}
+
+.team-section{
+    text-align: center;
+    padding: 150px 100px;
+    background-image:   url(background.webp);
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    
+}
+
+.team-section h2{
+    font-style: 2.5rem;
+    margin-bottom: 30px;
+    font-size: 70px;
+}
+
+.team-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.team-card{
+    background: #fff;
+    color: #333;
+    width:250px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0  5px 15px rgb(0,0,0,2);
+    transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+.contact{
+    background-color: rgb(26, 218, 154);
+    border: none;
+    color:white;
+    padding: 12px 24px;
+    text-align: center;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3 ease;
+    
+}
+.contact:hover{
+    background-color: #45a049;
+}
+
+.team-card img{
+    width: 100%;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.team-card h3{
+    font-size: 1.5rem;
+    margin: 15px 0 15px;
+}
+
+.role{
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.social-icons a{
+    display: inline-block;
+    margin: 5px;
+    width: 35px;
+    height: 35px;
+    background: #2575fc;
+    color: #fff;
+    line-height: 35px;
+    border-radius: 50%;
+    transition: background 0.3s ease;
+}
+
+.social-icons a:hover{
+    background: #6a11cb;
+
+}
+.team-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(111, 115, 234, 0.809);
+}
+*section{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+  
+}
+.landing{
+    
+    display: flex;
+    height: 100vh;
+    width: 100%;
+
+}
+.left-image{
+    background-image: url(background\ 3.jpg);
+    flex: 1;
+
+}
+.left-image img{
+   
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.right-text{
+    margin-left: auto;
+    width: 500px;
+    padding: 10px;
+    padding-top: 30%;
+    color: white;
+}
+.right-text h2{
+    font-family:'Times New Roman', Times, serif;
+}
+
+.right-text p{
+    font-size: 16px;
+    line-height: 1.6;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+
+@media(max-width:768px){
+    .team-container{
+        flex-direction: row;
+        align-items: center;
+    }
+}
